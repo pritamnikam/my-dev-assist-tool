@@ -8,7 +8,11 @@ private String name = "Default Product";
 
     public static ProductBuilder aProduct() { return new ProductBuilder(); }
     public ProductBuilder withName(String name) { this.name = name; return this; }
-    
+    public ProductBuilder withPrice(double price) {
+    this.price = price;
+    return this;
+}
+
     public Product build() {
         Product p = new Product();
         p.setName(name);
